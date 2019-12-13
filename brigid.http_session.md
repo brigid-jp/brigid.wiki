@@ -11,8 +11,8 @@ Name | Type | Summary
 progress | function (integer, integer) | callback for the progress of sending body data
 header | function (integer, table) | callback for the received header
 writer | function ([[view]]) | callback for the received body data
-username | string | username to use in authentication
-password | string | password to use in authentication
+username | [[data]] | username to use in authentication
+password | [[data]] | password to use in authentication
 
 ## Returns
 
