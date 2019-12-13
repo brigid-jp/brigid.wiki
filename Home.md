@@ -27,5 +27,5 @@ Name | Summary
 [[http_session:reqeust]] | send a HTTP(S) request
 [[http_session:close]] | close the HTTP(S) session
 [[view:get_string]] | get the view as a string
-[[view:get_pointer]] | get view's pointer
-[[view:get_size]] | get view's size in bytes
+[[view:get_pointer]] | get the pointer of the view
+[[view:get_size]] | get the size of the view in bytes
