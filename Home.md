@@ -6,10 +6,12 @@ My motivations are:
 * I want to use symmetric key cryptography in love2d.
 * I want to use HTTPS in love2d. 
 
-This module has several features:
-* small binary size because of using native platform backends.
-* love2d friendly.
+This module has features:
+* Small binary size because of using native platform backends.
+* Love2d friendly.
 * LuaJIT/FFI friendly.
 
-* [[brigid.crypto|brigid.crypto]]
-* [[brigid.http|brigid.http]]
+## API
+
+* [[brigid.crypto]]
+* [[brigid.http]]
