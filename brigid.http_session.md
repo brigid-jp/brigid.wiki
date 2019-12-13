@@ -8,9 +8,9 @@ http_session = brigid.http_session(parameters)
 
 Name | Type | Description
 ----|----|----
-progress | function (integer, integer) | callback for uploading progress information
-header | function (integer, table) | callback for response header
-writer | function ([[view]]) | callback for downloading data
+progress | function (integer, integer) | callback for the progress of sending body data
+header | function (integer, table) | callback for the received header
+writer | function ([[view]]) | callback for the received body data
 username | string |
 password | string |
 
