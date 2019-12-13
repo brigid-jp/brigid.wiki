@@ -1,4 +1,6 @@
-A virtual type to refer the memory block. Should be either of:
+A virtual type to refer the memory block.
+
+Should be either of:
 * string
 * number
 * [[view]]
