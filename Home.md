@@ -22,8 +22,8 @@ Name | Summary
 
 Name | Summary
 ----|----
-[[cryptor:update]] | .
-[[cryptor:close]] | .
+[[cryptor:update]] | update the cryptor state.
+[[cryptor:close]] | close the cryptor.
 [[http_session:reqeust]] | .
 [[http_session:close]] | .
 [[view:get_string]] | .
