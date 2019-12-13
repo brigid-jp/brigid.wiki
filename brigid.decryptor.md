@@ -2,7 +2,7 @@
 
 Name | Type | Description
 ----|----|----
-cipher | [[data\|type data]] | "aes-128-cbc", "aes-192-cbc" or "aes-256-cbc"
-key | [[data\|type data]] | symmetric key
-iv | [[data\|type data]] | initialization vector
-write | function ([[view\|type view]]) | callback for writing plaintext data
+cipher | [[data]] | "aes-128-cbc", "aes-192-cbc" or "aes-256-cbc"
+key | [[data]] | symmetric key
+iv | [[data]] | initialization vector
+write | function ([[view]]) | callback for writing plaintext data
