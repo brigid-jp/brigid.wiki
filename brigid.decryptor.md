@@ -6,7 +6,7 @@ decryptor = brigid.decryptor(cipher, key, iv, write)
 
 ## Parameters
 
-Name | Type | Description
+Name | Type | Summary
 ----|----|----
 cipher | [[data]] | "aes-128-cbc", "aes-192-cbc" or "aes-256-cbc"
 key | [[data]] | symmetric key
@@ -15,6 +15,6 @@ write | function ([[view]]) | callback for the plaintext
 
 ## Returns
 
-Name | Type | Description
+Name | Type | Summary
 ----|----|----
 decryptor | [[cryptor]] | created decryptor
