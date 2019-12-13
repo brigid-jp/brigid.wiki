@@ -9,6 +9,7 @@ My motivations are:
 This module has features:
 * Small binary size because of using native platform backends.
 * Love2d and LuaJIT friendly.
+* Lua 5.4 ready.
 
 ## Constructors
 
