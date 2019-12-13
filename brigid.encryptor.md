@@ -1,4 +1,4 @@
-Create an decryptor.
+Create an encryptor.
 
 ```
 encryptor = brigid.encryptor(cipher, key, iv, write)
