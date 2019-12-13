@@ -15,3 +15,4 @@ This module has features:
 
 * [[brigid.crypto]]
 * [[brigid.http]]
+* [[brigid.view]]
