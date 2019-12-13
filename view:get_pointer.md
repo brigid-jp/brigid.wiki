@@ -1,4 +1,4 @@
-Get the view's pointer.
+Get view's pointer.
 
 ```Lua
 pointer = view:get_pointer()
@@ -8,4 +8,4 @@ pointer = view:get_pointer()
 
 Name | Type | Summary
 ----|----|----
-pointer | [[pointer]] | the result pointer
+pointer | [[pointer]] | view's pointer
