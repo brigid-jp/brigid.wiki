@@ -1,4 +1,4 @@
-Create an decryptor.
+Create a decryptor.
 
 ```Lua
 decryptor = brigid.decryptor(cipher, key, iv, write)
