@@ -11,8 +11,22 @@ This module has features:
 * Love2d friendly.
 * LuaJIT/FFI friendly.
 
-## API
+## Constructors
 
-* [[brigid.crypto]]
-* [[brigid.http]]
-* [[brigid.view]]
+Name | Description
+----|----
+[[brigid.decryptor]] | Create an decryptor.
+[[brigid.encryptor]] | Create an encryptor.
+[[brigid.http_session]] | Create a HTTP(S) session.
+
+## Functions
+
+Name | Description
+----|----
+[[cryptor:update]] | .
+[[cryptor:close]] | .
+[[http_session:reqeust]] | .
+[[http_session:close]] | .
+[[view:get_string]] | .
+[[view:get_pointer]] | .
+[[view:get_size]] | .
