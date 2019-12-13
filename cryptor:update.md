@@ -1,15 +1,11 @@
 Update the cryptor state.
 
 ```Lua
-cryptor:update(in)
+cryptor:update(data)
 ```
 
 ## Parameters
 
 Name | Type | Summary
 ----|----|----
-in | [[data]] | input data
-
-## Returns
-
-None.
+data | [[data]] | input data
