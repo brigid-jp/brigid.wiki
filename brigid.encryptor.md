@@ -1,6 +1,6 @@
 Create an encryptor.
 
-```
+```Lua
 encryptor = brigid.encryptor(cipher, key, iv, write)
 ```
 
