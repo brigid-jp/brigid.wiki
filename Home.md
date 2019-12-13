@@ -1,10 +1,15 @@
 # brigid
 
-A samll but useful module linked with native platform backends.
+A small but useful module linked with native platform backends.
 
-L&ouml;VEでHTTPSと共有鍵暗号を使いたいという動機で開発したモジュールです。
-L&ouml;VEフレンドリーですが、L&ouml;VE以外の環境でも動作します。
-ネイティブなバックエンドを利用するため、バイナリサイズがちいさいという特徴を持ちます。
+My motivations are:
+* I want to use symmetric key cryptography in love2d.
+* I want to use HTTPS in love2d. 
 
-* [[brigid.crypto|brigid.crypto(ja)]]
-* [[brigid.http|brigid.http(ja)]]
+This module has several features:
+* small binary size because of using native platform backends.
+* love2d friendly.
+* LuaJIT/FFI friendly.
+
+* [[brigid.crypto|brigid.crypto]]
+* [[brigid.http|brigid.http]]
