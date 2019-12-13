@@ -8,4 +8,8 @@ http_session:request(parameters)
 
 Name | Type | Summary
 ----|----|----
-method | [[data]] | request method
+method | [[data]] | request method (default: "GET")
+url | [[data]] | request url
+header | table | request header fields
+data | [[data]] | request body data
+file | [[data]] | request body file
