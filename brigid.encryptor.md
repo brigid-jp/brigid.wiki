@@ -1,8 +1,10 @@
+Create an decryptor.
+
 ```
 encryptor = brigid.encryptor(cipher, key, iv, write)
 ```
 
-### Parameters
+## Parameters
 
 Name | Type | Description
 ----|----|----
@@ -11,7 +13,7 @@ key | [[data]] | symmetric key
 iv | [[data]] | initialization vector
 write | function ([[view]]) | callback for writing ciphertext data
 
-### Returns
+## Returns
 
 Name | Type | Description
 ----|----|----
