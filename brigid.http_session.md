@@ -1,17 +1,44 @@
-## Function
-
-### Synopsis
+## Synopsis
 
 ```Lua
-brigid.http_session(params:table)
+brigid.http_session(
+    parameters) -- [table]
 ```
 
-### Parameters
+## Parameters
 
-Name | Type | Default | Description
-----|----|----|----
-progress | function(now:integer, total:integer) | nil | callback for upload progress
-header | function(code:integer, header:table) | nil | callback for response header
-write | function(out:view) | nil | callback for response body
+### progress
 
+```Lua
+parameters.progress = function (
+    now, -- [integer]
+    total) -- [integer]
+end
+```
 
+### header
+
+```Lua
+parameters.header = function (
+    code, -- [integer]
+    header) -- [table]
+```
+
+### write
+
+```Lua
+parameters.write = function (
+    data) -- [view]
+```
+
+### username
+
+```Lua
+parameters.username = [string]
+```
+
+### password
+
+```Lua
+parameters.password = [string]
+```
