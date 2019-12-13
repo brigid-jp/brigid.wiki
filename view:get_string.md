@@ -8,4 +8,4 @@ string = view:get_string()
 
 Name | Type | Summary
 ----|----|----
-string | string |
+string | string | the data as a string
