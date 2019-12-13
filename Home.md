@@ -14,9 +14,9 @@ This module has features:
 
 Name | Summary
 ----|----
-[[brigid.decryptor]] | Create a decryptor.
-[[brigid.encryptor]] | Create an encryptor.
-[[brigid.http_session]] | Create a HTTP(S) session.
+[[brigid.decryptor]] | create a decryptor
+[[brigid.encryptor]] | create an encryptor
+[[brigid.http_session]] | create a HTTP(S) session
 
 ## Functions
 
