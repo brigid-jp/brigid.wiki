@@ -8,8 +8,7 @@ My motivations are:
 
 This module has features:
 * Small binary size because of using native platform backends.
-* Love2d friendly.
-* LuaJIT/FFI friendly.
+* Love2d and LuaJIT friendly.
 
 ## Constructors
 
