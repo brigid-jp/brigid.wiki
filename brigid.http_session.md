@@ -6,16 +6,16 @@ http_session = brigid.http_session(parameters)
 
 ## Paramters
 
-Name | Type | Description
+Name | Type | Summary
 ----|----|----
 progress | function (integer, integer) | callback for the progress of sending body data
 header | function (integer, table) | callback for the received header
 writer | function ([[view]]) | callback for the received body data
-username | string |
-password | string |
+username | string | username to use in authentication
+password | string | password to use in authentication
 
 ## Returns
 
-Name | Type | Description
+Name | Type | Summary
 ----|----|----
 http_session | [[http_session]] | created HTTP(S) session
