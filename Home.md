@@ -12,7 +12,7 @@ This module has features:
 
 ## Constructors
 
-Name | Description
+Name | Summary
 ----|----
 [[brigid.decryptor]] | Create an decryptor.
 [[brigid.encryptor]] | Create an encryptor.
@@ -20,7 +20,7 @@ Name | Description
 
 ## Functions
 
-Name | Description
+Name | Summary
 ----|----
 [[cryptor:update]] | .
 [[cryptor:close]] | .
