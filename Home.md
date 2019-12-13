@@ -25,7 +25,7 @@ Name | Summary
 [[cryptor:update]] | update the cryptor state.
 [[cryptor:close]] | close the cryptor.
 [[http_session:reqeust]] | send a HTTP(S) request
-[[http_session:close]] |
+[[http_session:close]] | close the HTTP(S) session
 [[view:get_string]] |
 [[view:get_pointer]] |
 [[view:get_size]] |
