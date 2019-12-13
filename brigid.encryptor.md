@@ -1,3 +1,7 @@
+```
+encryptor = brigid.encryptor(cipher, key, iv, write)
+```
+
 ### Parameters
 
 Name | Type | Description
