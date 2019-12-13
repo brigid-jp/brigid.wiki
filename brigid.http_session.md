@@ -4,7 +4,7 @@ Create an HTTP(S) session.
 http_session = brigid.http_session(parameters)
 ```
 
-## Paramters
+## Parameters
 
 Name | Type | Summary
 ----|----|----
