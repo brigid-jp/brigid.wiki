@@ -14,7 +14,7 @@ This module has features:
 
 ## Backends
 
-Platform | Crypto | HTTP
+Platform | Crypto | HTTP(S)
 ----|----|----
 UNIX or UNIX like systems | OpenSSL EVP | libcurl easy
 macOS and iOS | CommonCrypto | NSURLSession
