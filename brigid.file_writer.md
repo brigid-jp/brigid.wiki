@@ -8,4 +8,4 @@ writer = brigid.file_writer(path)
 
 Name | Type | Summary
 ----|----|----
-writer | file_writer | created writer
+writer | [[file_writer]] | created writer
