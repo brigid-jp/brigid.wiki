@@ -16,7 +16,7 @@ This module has features:
 
 Platform | Crypto | HTTP
 ----|----|----
-UNIX or UNIX like systems | OpenSSL EVP | libcurl
+UNIX or UNIX like systems | OpenSSL EVP | libcurl easy
 macOS and iOS | CommonCrypto | NSURLSession
 Windows | bcrypt | WinHTTP
 Android | javax.crypto | java.net.HttpURLConnection
