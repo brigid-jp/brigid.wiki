@@ -1,13 +1,14 @@
 # brigid
 
-A small but useful module linked with native platform backends.
+A small but useful module linked with the native platform backends.
 
 My motivations are:
-* I want to use symmetric key cryptography in love2d.
-* I want to use HTTPS in love2d. 
+* I want to use symmetric key cryptography in love2d, because some assets should be encrypted to publish.
+* I want to use HTTPS in love2d. Apple remarks apps should use TLS.
+* I want to use the native platform backends. Certification management is tedious work, I think.
 
 This module has features:
-* Small binary size because of using native platform backends.
+* Small binary size by using the native platform backends.
 * Love2d and LuaJIT friendly.
 * Lua 5.4 ready.
 
