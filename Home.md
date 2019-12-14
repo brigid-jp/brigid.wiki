@@ -5,7 +5,7 @@ A small but useful module linked with the native platform backends.
 My motivations are:
 * I want to use symmetric key cryptography in love2d, because some assets should be encrypted to publish.
 * I want to use HTTPS in love2d. Apple remarks apps should use TLS.
-* I want to use the native platform backends. Certification management is tedious work, I think.
+* I want to use the native platform backends. Certification management is a tedious work, I think.
 
 This module has features:
 * Small binary size by using the native platform backends.
