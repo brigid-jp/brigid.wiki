@@ -42,3 +42,10 @@ Name | Summary
 [[view:get_string]] | get the view as a string
 [[view:get_pointer]] | get the pointer of the view
 [[view:get_size]] | get the size of the view in bytes
+[[data_writer:write]] |
+[[data_writer:get_string]] |
+[[data_writer:get_pointer]] |
+[[data_writer:get_size]] |
+[[data_writer:close]] |
+[[file_writer:write]] |
+[[file_writer:close]] |
