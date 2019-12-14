@@ -12,6 +12,11 @@ This module has features:
 * Love2d and LuaJIT friendly.
 * Lua 5.4 ready.
 
+## Backends
+
+* [[crypto]]
+* [[http]]
+
 ## Constructors
 
 Name | Summary
