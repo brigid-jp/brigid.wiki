@@ -14,8 +14,12 @@ This module has features:
 
 ## Backends
 
-* [[crypto]]
-* [[http]]
+Platform | Crypto | HTTP
+----|----|----
+UNIX or UNIX like systems | OpenSSL EVP | libcurl
+macOS and iOS | CommonCrypto | NSURLSession
+Windows | bcrypt | WinHTTP
+Android | javax.crypto | java.net.HttpURLConnection
 
 ## Constructors
 
