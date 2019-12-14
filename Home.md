@@ -28,6 +28,8 @@ Name | Summary
 [[brigid.decryptor]] | create a decryptor
 [[brigid.encryptor]] | create an encryptor
 [[brigid.http_session]] | create a HTTP(S) session
+[[brigid.data_writer]] | create a data writer
+[[brigid.file_writer]] | create a file writer
 
 ## Functions
 
