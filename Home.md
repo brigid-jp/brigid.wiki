@@ -31,32 +31,3 @@ Name | Summary
 [[view]] | Temporal reference of the memory block
 [[data_writer]] | Data writer
 [[file_writer]] | File writer
-
-## Constructors
-
-Name | Summary
-----|----
-[[brigid.decryptor]] | create a decryptor
-[[brigid.encryptor]] | create an encryptor
-[[brigid.http_session]] | create a HTTP(S) session
-[[brigid.data_writer]] | create a data writer
-[[brigid.file_writer]] | create a file writer
-
-## Functions
-
-Name | Summary
-----|----
-[[cryptor:update]] | update the cryptor state.
-[[cryptor:close]] | close the cryptor.
-[[http_session:request]] | send a HTTP(S) request
-[[http_session:close]] | close the HTTP(S) session
-[[view:get_string]] | get the raw string as a string
-[[view:get_pointer]] | get the pointer of the view
-[[view:get_size]] | get the size of the view in bytes
-[[data_writer:write]] | write a data
-[[data_writer:get_string]] | get the raw string as a string
-[[data_writer:get_pointer]] | get the pointer of the data
-[[data_writer:get_size]] | get the size of the data in bytes
-[[data_writer:close]] | close the writer
-[[file_writer:write]] | write a data
-[[file_writer:close]] | close the writer
