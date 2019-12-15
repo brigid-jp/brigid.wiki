@@ -1,1 +1,1 @@
-A type representing the encryptor or the decryptor.
+A type representing an encryptor or a decryptor.
