@@ -1,4 +1,4 @@
-Get the view as a string.
+Get the raw data as a string.
 
 ```Lua
 string = view:get_string()
