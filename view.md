@@ -1,4 +1,4 @@
-Temporal reference of the memory block.
+Temporal reference of the memory block. The module constructs a view of the internal buffer and provides it to the callback.
 
 ## Functions
 
