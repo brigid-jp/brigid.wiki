@@ -4,8 +4,8 @@ Encrypt or decrypt a data, then invoke the callback.
 
 Name | Summary
 ----|----
-[[brigid.decryptor]] | create a decryptor
 [[brigid.encryptor]] | create an encryptor
+[[brigid.decryptor]] | create a decryptor
 
 ## Functions
 
