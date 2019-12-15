@@ -1,1 +1,1 @@
-A type representing a HTTP(S) session.
+Send a HTTP(S) request, then invoke the callbacks.
