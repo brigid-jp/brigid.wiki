@@ -1,4 +1,4 @@
-Virtual type to refer the memory block.
+A virtual type to refer the memory block.
 
 Should be either of:
 * string
