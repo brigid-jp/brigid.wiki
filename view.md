@@ -1,1 +1,1 @@
-A type to refer the memory block.
+Type to refer the memory block.
