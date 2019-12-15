@@ -1,1 +1,1 @@
-HTTP(S) session.
+A type representing a HTTP(S) session.
