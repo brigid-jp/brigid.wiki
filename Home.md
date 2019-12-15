@@ -23,8 +23,8 @@ Android | javax.crypto | java.net.HttpURLConnection
 
 ## Interfaces
 
-* [[Error handling]]
-* [[FFI]]
+* [[error]]
+* [[ffi]]
 * [[toclose]]
 
 ## Types
