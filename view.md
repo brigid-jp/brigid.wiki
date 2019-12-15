@@ -1,1 +1,1 @@
-Type to refer the memory block.
+Temporal reference of the memory block.
