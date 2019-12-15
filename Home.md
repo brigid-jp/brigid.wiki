@@ -25,12 +25,12 @@ Android | javax.crypto | java.net.HttpURLConnection
 
 Name | Summary
 ----|----
-[[cryptor]] |
-[[http_session]] |
-[[data]] |
-[[view]] |
-[[data_writer]] |
-[[file_writer]] |
+[[cryptor]] | Encrypt or decrypt a data, then invoke the callback
+[[http_session]] | Send a HTTP(S) request, then invoke the callbacks
+[[data]] | Virtual type to refer the memory block
+[[view]] | Type to refer the memory block
+[[data_writer]] | Data writer
+[[file_writer]] | File writer
 
 ## Constructors
 
