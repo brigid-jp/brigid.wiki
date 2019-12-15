@@ -21,6 +21,17 @@ macOS and iOS | CommonCrypto | NSURLSession
 Windows | bcrypt | WinHTTP
 Android | javax.crypto | java.net.HttpURLConnection
 
+## Types
+
+Name | Summary
+----|----
+[[cryptor]] |
+[[http_session]] |
+[[data]] |
+[[view]] |
+[[data_writer]] |
+[[file_writer]] |
+
 ## Constructors
 
 Name | Summary
