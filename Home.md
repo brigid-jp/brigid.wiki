@@ -23,7 +23,9 @@ Android | javax.crypto | java.net.HttpURLConnection
 
 ## Interfaces
 
-* [[Error Handling]]
+* [[Error handling]]
+* [[FFI]]
+* [[toclose]]
 
 ## Types
 
