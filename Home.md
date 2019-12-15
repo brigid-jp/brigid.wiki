@@ -39,11 +39,11 @@ Name | Summary
 [[cryptor:close]] | close the cryptor.
 [[http_session:request]] | send a HTTP(S) request
 [[http_session:close]] | close the HTTP(S) session
-[[view:get_string]] | get a raw string
+[[view:get_string]] | get the raw string as a string
 [[view:get_pointer]] | get the pointer of the view
 [[view:get_size]] | get the size of the view in bytes
 [[data_writer:write]] | write a data
-[[data_writer:get_string]] | get a raw string
+[[data_writer:get_string]] | get the raw string as a string
 [[data_writer:get_pointer]] | get the pointer of the data
 [[data_writer:get_size]] | get the size of the data in bytes
 [[data_writer:close]] | close the writer
