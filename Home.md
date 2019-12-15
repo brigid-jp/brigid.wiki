@@ -27,8 +27,8 @@ Name | Summary
 ----|----
 [[cryptor]] | Encrypt or decrypt a data, then invoke the callback
 [[http_session]] | Send a HTTP(S) request, then invoke the callbacks
-[[data]] | Virtual type to refer the memory block
-[[view]] | Type to refer the memory block
+[[data]] | Virtual reference of the memory block
+[[view]] | Temporal reference of the memory block
 [[data_writer]] | Data writer
 [[file_writer]] | File writer
 
