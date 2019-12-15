@@ -4,8 +4,8 @@ A small but useful module linked with the native platform backends.
 
 My motivations are:
 * I want to use symmetric key cryptography algorithms in love2d, because some assets should be encrypted to publish.
-* I want to use HTTPS in love2d. Apple remarks the apps should use TLS.
-* I want to use the native platform backends. Certification management is a tedious work, I think.
+* I want to use HTTPS in love2d.
+* I want to use the native platform backends.
 
 This module has features:
 * Small binary size by using the native platform backends.
@@ -39,13 +39,13 @@ Name | Summary
 [[cryptor:close]] | close the cryptor.
 [[http_session:request]] | send a HTTP(S) request
 [[http_session:close]] | close the HTTP(S) session
-[[view:get_string]] | get the view as a string
+[[view:get_string]] | get a raw string
 [[view:get_pointer]] | get the pointer of the view
 [[view:get_size]] | get the size of the view in bytes
-[[data_writer:write]] |
-[[data_writer:get_string]] |
-[[data_writer:get_pointer]] |
-[[data_writer:get_size]] |
-[[data_writer:close]] |
-[[file_writer:write]] |
-[[file_writer:close]] |
+[[data_writer:write]] | write a data
+[[data_writer:get_string]] | get a raw string
+[[data_writer:get_pointer]] | get the pointer of the data
+[[data_writer:get_size]] | get the size of the data in bytes
+[[data_writer:close]] | close the writer
+[[file_writer:write]] | write a data
+[[file_writer:close]] | close the writer
