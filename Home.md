@@ -3,7 +3,7 @@
 A small but useful module linked with the native platform backends.
 
 My motivations are:
-* I want to use symmetric key cryptography algorithms in love2d, because some assets should be encrypted to publish.
+* I want to use AES-256-CBC in love2d, because some assets should be encrypted to publish.
 * I want to use HTTPS in love2d.
 * I want to use the native platform backends.
 
