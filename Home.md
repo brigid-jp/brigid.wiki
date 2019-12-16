@@ -21,7 +21,7 @@ macOS and iOS | CommonCrypto | NSURLSession
 Windows | bcrypt | WinHTTP
 Android | javax.crypto | java.net.HttpURLConnection
 
-## Interfaces
+## Concepts
 
 * [[error]]
 * [[ffi]]
