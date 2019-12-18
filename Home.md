@@ -4,7 +4,7 @@ A small but useful module.
 
 My motivations are:
 * I want to use AES-256-CBC in love2d, because some assets should be encrypted to publish.
-* I want to use HTTPS in love2d.
+* I want to use HTTPS in love2d. LuaSocket is nice, but supports only HTTP.
 * I want to use the native platform backends.
 
 This module has features:
