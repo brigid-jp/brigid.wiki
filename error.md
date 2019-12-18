@@ -1,7 +1,7 @@
 If there is a logical problem (e.g. bad argument), functions report the error.
 Otherwise, functions return nil and an error message.
 
-## Example
+## Examples
 
 ```Lua
 local result, message = pcall(brigid.file_writer, {})
