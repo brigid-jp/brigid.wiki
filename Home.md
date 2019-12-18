@@ -9,8 +9,9 @@ My motivations are:
 
 This module has features:
 * Small binary size by using the native platform backends.
-* L&ouml;VE and [[LuaJIT|https://luajit.org/]] friendly.
-* Lua 5.4 ready. Types except `view` have `__closed` metamethod.
+* L&ouml;VE friendly. Functions accept data of L&ouml;VE.
+* [[LuaJIT|https://luajit.org/]] friendly. You can use ffi.copy to improve performance.
+* Lua 5.4 ready. Types except [[view]] have __closed metamethod.
 
 ## Backends
 
