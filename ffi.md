@@ -1,3 +1,5 @@
+## Examples
+
 ```Lua
 local data
 local function f(view)
