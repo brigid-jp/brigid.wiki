@@ -1,6 +1,6 @@
 # brigid
 
-A small but useful module linked with the native platform backends.
+A small but useful module.
 
 My motivations are:
 * I want to use AES-256-CBC in love2d, because some assets should be encrypted to publish.
