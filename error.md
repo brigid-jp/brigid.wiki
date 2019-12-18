@@ -1,29 +1,14 @@
-If an logic error occurred, 
+If there is a logical problem (e.g. bad argument), functions report the error.
+Otherwise, functions return nil and an error message.
 
-
-
+## Example
 
 ```Lua
-function f()
-   error() -- if logic error
-   return nil, message -- if runtime error
-end
-
-
-result, message = function ()
-end
-
-
-
+brigid.file_writer {}
 ```
 
-
-
-
-
-A function reports error:
-* an invalid argument error
-* an unrecoverable error such that no memory
-
-A function return nil and message:
-* runtime error
+```Lua
+local result, message = brigid.file_writer "/no-such-folder/no-such-file.txt"
+assert(not result)
+print(message)
+```
