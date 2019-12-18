@@ -10,7 +10,7 @@ My motivations are:
 This module has features:
 * Small binary size by using the native platform backends.
 * Love2d and [[LuaJIT|https://luajit.org/]] friendly.
-* Lua 5.4 ready.
+* Lua 5.4 ready. Types except `view` have `__closed` metamethod.
 
 ## Backends
 
