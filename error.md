@@ -8,6 +8,7 @@ local result, message = pcall(brigid.file_writer, {})
 assert(not result)
 print(message)
 ```
+
 ```
 bad argument #2 to '?' (string expected, got table)
 ```
@@ -17,6 +18,7 @@ local result, message = brigid.file_writer "/no-such-folder/no-such-file.txt"
 assert(not result)
 print(message)
 ```
+
 ```
 No such file or directory (error number 2) at stdio.cpp:23
 ```
