@@ -3,13 +3,13 @@
 A small but useful module.
 
 My motivations are:
-* I want to use AES-256-CBC in love2d, because some assets should be encrypted to publish.
-* I want to use HTTPS in love2d. LuaSocket is nice, but supports only HTTP.
+* I want to use AES-256-CBC in [[love2d|https://love2d.org/]], because some assets should be encrypted to publish.
+* I want to use HTTPS in love2d. [[LuaSocket|http://w3.impa.br/~diego/software/luasocket/] is nice, but supports only HTTP.
 * I want to use the native platform backends.
 
 This module has features:
 * Small binary size by using the native platform backends.
-* Love2d and LuaJIT friendly.
+* Love2d and [[LuaJIT|https://luajit.org/]] friendly.
 * Lua 5.4 ready.
 
 ## Backends
