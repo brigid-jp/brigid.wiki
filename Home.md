@@ -15,7 +15,7 @@ This module has features:
 
 ## How to build
 
-* [[Visual Studio 2013]],
+* [[Visual Studio 2013]]
 * Otherwise, `luarocks install brigid`
 
 ## Backends
