@@ -12,3 +12,30 @@ Name | Summary
 ----|----
 [[http_session:request]] | Send a HTTP(S) request
 [[http_session:close]] | Close the HTTP(S) session
+
+## Examples
+
+```Lua
+local http_session = brigid.http_session {
+  progress = function (now, total)
+    io.write("progress ", now, "/", total, "\n")
+  end;
+  header = function (code, header)
+    io.write("status code ", code, "\n")
+    for k, v in pairs(header)
+      io.write(k, ": ", v, "\n")
+    end
+    io.write "\n"
+  end;
+  write = function (view)
+    io.write(view:get_string())
+  end;
+}
+http_session:request {
+  method = "GET";
+  url = "https://github.com/brigid-jp/wiki/http_session";
+  header = {
+    ["User-Agent"] = "Awesome-User-Agent";
+  };
+}
+```
