@@ -1,9 +1,6 @@
 Create an encryptor.
 
 ```Lua
--- on success
-encryptor = brigid.encryptor(cipher, key, iv, write)
--- on failure
 result, message = brigid.encryptor(cipher, key, iv, write)
 ```
 
@@ -12,14 +9,13 @@ result, message = brigid.encryptor(cipher, key, iv, write)
 Name | Type | Summary
 ----|----|----
 cipher | [[data]] | "aes-128-cbc", "aes-192-cbc" or "aes-256-cbc"
-key | [[data]] | symmetric key
-iv | [[data]] | initialization vector
-write | function ([[view]]) | callback for the ciphertext
+key | [[data]] | The symmetric key
+iv | [[data]] | The initialization vector
+write | function ([[view]]) | The callback for the ciphertext
 
 ## Returns
 
 Name | Type | Summary
 ----|----|----
-encryptor | [[cryptor]] | created encryptor
-result | nil |
+result | [[cryptor]] or fail | The encryptor on success, or fail.
 message | string | the error message
