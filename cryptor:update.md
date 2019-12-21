@@ -8,4 +8,6 @@ cryptor:update(data)
 
 Name | Type | Summary
 ----|----|----
-data | [[data]] | input data
+data | [[data]] | The input data
+padding | boolean | True if want to finalize (default: false)
+
