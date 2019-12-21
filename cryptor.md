@@ -4,12 +4,12 @@ Encrypt or decrypt a data, then invoke the callback.
 
 Name | Summary
 ----|----
-[[brigid.encryptor]] | create an encryptor
-[[brigid.decryptor]] | create a decryptor
+[[brigid.encryptor]] | Create an encryptor
+[[brigid.decryptor]] | Create a decryptor
 
 ## Functions
 
 Name | Summary
 ----|----
-[[cryptor:update]] | update the cryptor state.
-[[cryptor:close]] | close the cryptor.
+[[cryptor:update]] | Update the cryptor state.
+[[cryptor:close]] | Close the cryptor.
