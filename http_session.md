@@ -33,7 +33,7 @@ local http_session = brigid.http_session {
 }
 http_session:request {
   method = "GET";
-  url = "https://github.com/brigid-jp/wiki/http_session";
+  url = "https://github.com/brigid-jp/brigid/wiki/http_session";
   header = {
     ["User-Agent"] = "Awesome-User-Agent";
   };
