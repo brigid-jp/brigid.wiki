@@ -11,7 +11,8 @@ There are library dependencies:
 * L&ouml;VE: lua51.dll is required for love.exe
 
 I want to build the module link with lua51.dll to use with L&ouml;VE.
-Finally, I setup the file layout:
+My file layout is:
+
 ```
 c:/opt/lua-x64/bin/lua5.1.dll
 c:/opt/lua-x64/bin/lua5.1.exe
@@ -28,3 +29,4 @@ c:/opt/lua-x64/include/lualib.h
 -- rename lua51.lib of LuaBinaries to lua5.1.lib
 c:/opt/lua-x64/lib/lua5.1.lib
 ```
+
