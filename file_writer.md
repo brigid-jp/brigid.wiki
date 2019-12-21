@@ -11,4 +11,4 @@ Name | Summary
 Name | Summary
 ----|----
 [[file_writer:write]] | Write a data
-[[file_writer:close]] | Close the writer
+[[file_writer:close]] | Close the file writer
