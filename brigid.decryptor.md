@@ -17,5 +17,5 @@ write | function ([[view]]) | the callback for the plaintext
 
 Name | Type | Summary
 ----|----|----
-result | [[cryptor]] or [[fail] | The decryptor on success
+result | [[cryptor]] or [[fail]] | The decryptor on success
 message | string | The error message
