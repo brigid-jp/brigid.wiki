@@ -1,4 +1,4 @@
-If there is a logical problem (e.g. bad argument), functions report the error.
+If there is a logical problem (e.g. bad argument), functions report an error.
 Otherwise, functions return nil and an error message.
 
 ## Examples
