@@ -1,11 +1,12 @@
 Create a data writer.
 
 ```Lua
-writer = brigid.data_writer()
+result, message = brigid.data_writer()
 ```
 
 ## Returns
 
 Name | Type | Summary
 ----|----|----
-writer | [[data_writer]] | created writer
+result | [[data_writer]] or [[fail]] | The writer on success
+message | string | The error message
