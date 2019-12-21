@@ -1,7 +1,8 @@
 Update the cryptor state.
 
 ```Lua
-cryptor:update(data)
+result, message = cryptor:update(data)
+result, message = cryptor:update(data, padding)
 ```
 
 ## Parameters
@@ -9,5 +10,11 @@ cryptor:update(data)
 Name | Type | Summary
 ----|----|----
 data | [[data]] | The input data
-padding | boolean | True if want to finalize (default: false)
+padding | boolean | Finalize or not (default: false)
 
+## Returns
+
+Name | Type | Summary
+----|----|----
+result | [[Cryptor]] or [[fail]] | The cryptor on success
+message | string | The error message
