@@ -9,9 +9,9 @@ My motivations are:
 
 This module has features:
 * Small binary size by using the native platform backends.
-* L&ouml;VE friendly. Functions accept [[love.data|https://love2d.org/wiki/love.data]] as arguments.
+* L&ouml;VE friendly. Almost functions accept [[love.data|https://love2d.org/wiki/love.data]] as arguments.
 * [[LuaJIT|https://luajit.org/]] friendly. You can use [[ffi.copy|https://luajit.org/ext_ffi_api.html#ffi_copy]] to improve performance.
-* Lua 5.4 ready. Types except [[view]] have __close metamethod.
+* Lua 5.4 ready. Almost types have __close metamethod.
 
 ## Backends
 
