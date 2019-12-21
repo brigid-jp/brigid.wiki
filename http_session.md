@@ -4,11 +4,11 @@ Send a HTTP(S) request, then invoke the callbacks.
 
 Name | Summary
 ----|----
-[[brigid.http_session]] | create a HTTP(S) session
+[[brigid.http_session]] | Create a HTTP(S) session
 
 ## Functions
 
 Name | Summary
 ----|----
-[[http_session:request]] | send a HTTP(S) request
-[[http_session:close]] | close the HTTP(S) session
+[[http_session:request]] | Send a HTTP(S) request
+[[http_session:close]] | Close the HTTP(S) session
