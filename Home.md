@@ -17,6 +17,10 @@ This module has features:
 
 * [[Visual Studio 2013]]
 
+```
+luarocks install brigid
+```
+
 ## Backends
 
 Platform | Crypto | HTTP(S)
