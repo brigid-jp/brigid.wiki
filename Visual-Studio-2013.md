@@ -30,3 +30,5 @@ c:/opt/lua-x64/include/lualib.h
 c:/opt/lua-x64/lib/lua5.1.lib
 ```
 
+(You can download [[them|https://brigid.jp/archive/lua-x64.zip]], if you want)
+
