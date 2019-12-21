@@ -1,4 +1,4 @@
-Create an encryptor.
+Create the encryptor.
 
 ```Lua
 result, message = brigid.encryptor(cipher, key, iv, write)
@@ -17,5 +17,5 @@ write | function ([[view]]) | The callback for the ciphertext
 
 Name | Type | Summary
 ----|----|----
-result | [[cryptor]] or [[fail]] | The encryptor on success.
-message | string | the error message
+result | [[cryptor]] or [[fail]] | The encryptor on success
+message | string | The error message
