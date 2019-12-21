@@ -5,10 +5,10 @@ A small but useful module.
 My motivations are:
 * I want to use symmetric key encryption algorithms in [[L&ouml;VE|https://love2d.org/]], because some assets should be encrypted to publish.
 * I want to use HTTPS in L&ouml;VE. [[LuaSocket|http://w3.impa.br/~diego/software/luasocket/]] does not support HTTPS.
-* I want to use the native platform backends.
+* I want to use native platform backends.
 
 This module has features:
-* Small binary size by using the native platform backends.
+* Small binary size by using native platform backends.
 * L&ouml;VE friendly. Almost functions accept [[love.data|https://love2d.org/wiki/love.data]] as arguments.
 * [[LuaJIT|https://luajit.org/]] friendly. You can use [[ffi.copy|https://luajit.org/ext_ffi_api.html#ffi_copy]] to improve performance.
 * Lua 5.4 ready. Almost types have __close metamethod.
