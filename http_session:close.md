@@ -1,5 +1,11 @@
 Close the HTTP(S) session.
 
 ```Lua
-http_session:close()
+result = http_session:close()
 ```
+
+## Returns
+
+Name | Type | Summary
+----|----|----
+result | [[http_session]] | The closed HTTP(S) session
