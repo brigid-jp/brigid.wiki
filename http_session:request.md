@@ -1,6 +1,9 @@
 Send a HTTP(S) request.
+If the request body exists, the progress callback is invoked once or more.
+Then, the header callback is invoked.
+If the response body exists, the write callback is invoked once or more.
 
-```
+```Lua
 result, message = http_session:request(parameters)
 ```
 
