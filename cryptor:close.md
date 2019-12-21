@@ -1,5 +1,11 @@
 Close the cryptor.
 
 ```Lua
-cryptor:close()
+result = cryptor:close()
 ```
+
+## Returns
+
+Name | Type | Summary
+----|----|----
+result | [[cryptor]] | The closed cryptor
