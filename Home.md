@@ -17,7 +17,7 @@ This module has features:
 
 * [[Visual Studio 2013]]
 
-```
+```Sh
 luarocks install brigid
 ```
 
