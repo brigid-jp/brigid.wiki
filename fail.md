@@ -1,3 +1,5 @@
+# error and fail
+
 If there is a logical problem (e.g. bad argument), functions report the error.
 Otherwise, functions return fail and the error message.
 
