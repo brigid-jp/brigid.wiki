@@ -9,3 +9,22 @@ Therefore I prepare the compatible development environments.
 There are library dependencies:
 * LuaBinaries: lua5.1.dll is required for lua5.1.exe, lua5.1.lib and lua51.dll. lua51.dll is required for lua51.lib.
 * L&ouml;VE: lua51.dll is required for love.exe
+
+I want to build the module link with lua51.dll to use with L&ouml;VE.
+Finally, I setup the file layout:
+```
+c:/opt/lua-x64/bin/lua5.1.dll
+c:/opt/lua-x64/bin/lua5.1.exe
+c:/opt/lua-x64/bin/lua51.dll
+c:/opt/lua-x64/bin/luarocks-admin.exe
+c:/opt/lua-x64/bin/luarocks.exe
+
+c:/opt/lua-x64/include/lauxlib.h
+c:/opt/lua-x64/include/lua.h
+c:/opt/lua-x64/include/lua.hpp
+c:/opt/lua-x64/include/luaconf.h
+c:/opt/lua-x64/include/lualib.h
+
+-- rename lua51.lib of LuaBinaries to lua5.1.lib
+c:/opt/lua-x64/lib/lua5.1.lib
+```
