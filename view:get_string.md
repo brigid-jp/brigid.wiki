@@ -1,11 +1,12 @@
 Get the raw data as a string.
 
 ```Lua
-string = view:get_string()
+result, message = view:get_string()
 ```
 
 ## Returns
 
 Name | Type | Summary
 ----|----|----
-string | string | raw data representation
+result | string or [[fail]] | The raw data on success
+message | string | The error message
