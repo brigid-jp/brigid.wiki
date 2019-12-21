@@ -24,7 +24,7 @@ Android | javax.crypto | java.net.HttpURLConnection
 
 ## Concepts
 
-* [[error]]
+* [[fail]]
 * [[ffi]]
 * [[toclose]]
 
