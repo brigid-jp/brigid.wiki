@@ -1,4 +1,4 @@
-Create the encryptor.
+Create an encryptor.
 
 ```Lua
 result, message = brigid.encryptor(cipher, key, iv, write)
