@@ -7,7 +7,5 @@ Therefore I prepare the compatible development environments.
 * [[luarocks-3.2.1-windows-32.zip|https://luarocks.github.io/luarocks/releases/luarocks-3.2.1-windows-32.zip]]
 
 There are library dependencies:
-* LuaBinaries
-** lua5.1.exe depends to lua5.1.dll
-* L&ouml;VE
-** love.exe depends to lua51.dll
+* LuaBinaries: lua5.1.dll is required by lua5.1.exe, lua5.1.lib and lua51.dll. lua51.dll is required by lua51.lib.
+* L&ouml;VE: lua51.dll is required by love.exe
