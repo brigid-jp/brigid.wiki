@@ -4,11 +4,11 @@ Write a data directly to the file.
 
 Name | Summary
 ----|----
-[[brigid.file_writer]] | create a file writer
+[[brigid.file_writer]] | Create a file writer
 
 ## Functions
 
 Name | Summary
 ----|----
-[[file_writer:write]] | write a data
-[[file_writer:close]] | close the writer
+[[file_writer:write]] | Write a data
+[[file_writer:close]] | Close the writer
