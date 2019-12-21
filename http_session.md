@@ -22,7 +22,7 @@ local http_session = brigid.http_session {
   end;
   header = function (code, header)
     io.write("status code ", code, "\n")
-    for k, v in pairs(header)
+    for k, v in pairs(header) do
       io.write(k, ": ", v, "\n")
     end
     io.write "\n"
