@@ -1,1 +1,1 @@
-I am not good at English. Any correction is welcome.
+I am not an native English speaker. Any correction is welcome.
