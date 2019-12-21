@@ -1,5 +1,11 @@
-Close the writer.
+Close the data writer.
 
 ```Lua
-data_writer:close()
+result = data_writer:close()
 ```
+
+## Returns
+
+Name | Type | Summary
+----|----|----
+result | [[data_writer]] | The closed data writer
