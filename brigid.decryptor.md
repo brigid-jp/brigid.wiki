@@ -9,9 +9,9 @@ result, message = brigid.decryptor(cipher, key, iv, write)
 Name | Type | Summary
 ----|----|----
 cipher | [[data]] | "aes-128-cbc", "aes-192-cbc" or "aes-256-cbc"
-key | [[data]] | the symmetric key
-iv | [[data]] | the initialization vector
-write | function ([[view]]) | the callback for the plaintext
+key | [[data]] | The symmetric key
+iv | [[data]] | The initialization vector
+write | function ([[view]]) | The callback for the plaintext
 
 ## Returns
 
