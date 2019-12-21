@@ -1,11 +1,18 @@
 Write a data.
 
 ```Lua
-data_writer:write(data)
+result, message = data_writer:write(data)
 ```
 
 ## Parameters
 
 Name | Type | Summary
 ----|----|----
-data | [[data]] | data to write
+data | [[data]] | The data to write
+
+## Returns
+
+Name | Type | Summary
+----|----|----
+result | [[data_writer]] or [[fail]] | The data writer on success
+message | string | The error message
