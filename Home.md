@@ -13,6 +13,10 @@ This module has features:
 * [[LuaJIT|https://luajit.org/]] friendly. You can use [[ffi.copy|https://luajit.org/ext_ffi_api.html#ffi_copy]] to improve the performance.
 * Lua 5.4 ready. Most types have __close metamethod.
 
+## How to build
+
+* Visual Studio 2013
+
 ## Backends
 
 Platform | Crypto | HTTP(S)
