@@ -1,17 +1,18 @@
 Create a file writer.
 
 ```Lua
-writer = brigid.file_writer(path)
+result, message = brigid.file_writer(path)
 ```
 
 ## Parameters
 
 Name | Type | Summary
 ----|----|----
-path | [[data]] | path of the file
+path | [[data]] | The path of the file
 
 ## Returns
 
 Name | Type | Summary
 ----|----|----
-writer | [[file_writer]] | created writer
+result | [[file_writer]] or [[fail]] | The file writer on success
+message | string | The error message
