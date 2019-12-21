@@ -8,5 +8,5 @@ result, message = brigid.data_writer()
 
 Name | Type | Summary
 ----|----|----
-result | [[data_writer]] or [[fail]] | The writer on success
+result | [[data_writer]] or [[fail]] | The data writer on success
 message | string | The error message
