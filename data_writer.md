@@ -14,3 +14,4 @@ Name | Summary
 [[data_writer:get_string]] | Get the raw string as a string
 [[data_writer:get_pointer]] | Get the pointer of the data
 [[data_writer:get_size]] | Get the size of the data in bytes
+[[data_writer:close]] | Close the data writer
