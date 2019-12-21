@@ -8,4 +8,11 @@ file_writer:write(data)
 
 Name | Type | Summary
 ----|----|----
-data | [[data]] | data to write
+data | [[data]] | The data to write
+
+## Returns
+
+Name | Type | Summary
+----|----|----
+result | [[file_writer]] or [[fail]] | The file writer on success
+message | string | The error message
