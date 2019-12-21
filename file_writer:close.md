@@ -1,5 +1,11 @@
-Close the writer
+Close the file writer
 
 ```Lua
-file_writer:close()
+result = file_writer:close()
 ```
+
+## Returns
+
+Name | Type | Summary
+----|----|----
+result | [[file_writer]] | The closed file writer
