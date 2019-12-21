@@ -1,4 +1,4 @@
-Update the cryptor state.
+Update the cryptor state, then invoke the write callback if the output data exists.
 
 ```Lua
 result, message = cryptor:update(data)
