@@ -1,11 +1,11 @@
 Get the size of the view in bytes.
 
 ```Lua
-size = view:get_size()
+result = view:get_size()
 ```
 
-## return
+## Returns
 
 Name | Type | Summary
 ----|----|----
-size | integer | size of the view
+result | integer | the size of the view
