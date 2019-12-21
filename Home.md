@@ -42,3 +42,9 @@ Name | Summary
 [[view]] | Temporal reference of the memory block
 [[data_writer]] | Data writer
 [[file_writer]] | File writer
+
+## Functions
+
+Name | Summary
+----|----
+[[brigid.get_version]] | Get the version of the module
