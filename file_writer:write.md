@@ -1,7 +1,7 @@
 Write a data.
 
 ```Lua
-file_writer:write(data)
+result, message = file_writer:write(data)
 ```
 
 ## Parameters
