@@ -11,7 +11,7 @@ There are library dependencies:
 * L&ouml;VE: lua51.dll is required for love.exe
 
 I want to build the module link with lua51.dll to use with L&ouml;VE.
-My file layout is:
+My file layouts are:
 
 ```
 c:/opt/lua-x64/bin/lua5.1.dll
