@@ -1,5 +1,5 @@
-If there is a logical problem (e.g. bad argument), functions report the error.
-Otherwise, functions return fail and the error message.
+If there is a logical problem (e.g. bad argument), the function reports the error.
+Otherwise, the function returns fail and the error message.
 
 ## The notation fail
 
