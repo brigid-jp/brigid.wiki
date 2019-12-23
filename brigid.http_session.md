@@ -23,4 +23,4 @@ The callbacks explicitly cancel the task by returning false.
 Name | Type | Summary
 ----|----|----
 result | [[http_session]] or [[fail]] | The HTTP(S) session on success
-message | string | The error message
+message | string | "cancel" when the callback explicitly cancel the task, or the error message
