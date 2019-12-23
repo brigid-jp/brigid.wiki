@@ -38,6 +38,5 @@ First, start the developer command prompt for Visual Studio by administrator use
 ```
 chcp 65001
 set PATH=c:\opt\lua-x64\bin;%PATH%
-luarocks --lua-version 5.1 config
-luarocks --lua-version 5.1 make
+luarocks --lua-version 5.1 install brigid
 ```
