@@ -15,7 +15,9 @@ This module has features:
 
 ## How to build
 
-* [[Visual Studio 2013]]
+* [[Windows|build.windows]]
+* [[iOS|build.iOS]]
+* [[Android|build.android]]
 * Otherwise, `luarocks install brigid`
 
 ## Backends
