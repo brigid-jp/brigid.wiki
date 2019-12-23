@@ -1,4 +1,4 @@
-The L&ouml;VE is built by Visual Studio 2013.
+L&ouml;VE is built by Visual Studio 2013.
 Therefore I prepare the compatible development environments.
 
 * Microsoft Visual Studio Community 2013 with Update 5
