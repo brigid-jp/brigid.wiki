@@ -14,6 +14,10 @@ write | function ([[view]]) | The callback for the received body data
 username | [[data]] | The username to use in authentication
 password | [[data]] | The password to use in authentication
 
+## Callbacks
+
+The callbacks explicitly cancel the task by returning false.
+
 ## Returns
 
 Name | Type | Summary
