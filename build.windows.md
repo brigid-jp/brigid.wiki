@@ -15,7 +15,7 @@ LuaBinaries | lua51.dll is required for lua51.lib
 L&ouml;VE | lua51.dll is required for love.exe
 
 I want to build the module link with lua51.dll to use with L&ouml;VE.
-My file layouts are:
+My file layout is:
 
 ```
 c:/opt/lua-x64/bin/lua5.1.dll
