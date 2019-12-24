@@ -18,7 +18,7 @@ This module has features:
 * [[Windows|build.windows]]
 * [[iOS|build.iOS]]
 * [[Android|build.android]]
-* Otherwise, simply:
+* Otherwise:
 
 ```Shell
 luarocks install brigid
