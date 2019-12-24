@@ -10,7 +10,7 @@ Name | Type | Summary
 ----|----|----
 progress | function (now, total) | The callback for the progress of sending body data
 header | function (code, header) | The callback for the received header
-write | function (body) | The callback for the received body data
+write | function (out) | The callback for the received body data
 username | [[data]] | The username to use in authentication
 password | [[data]] | The password to use in authentication
 
@@ -31,7 +31,7 @@ progress | now | integer | The number of bytes uploaded
 progress | total | integer | The total number of bytes expects to upload
 header | code | header | The response status code
 header | header | table | The response header fields
-write | body | [[view]] | The response body data
+write | out | [[view]] | The response body data
 
 ### Returns
 
