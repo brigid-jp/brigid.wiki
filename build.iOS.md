@@ -1,4 +1,4 @@
-I have forked L&ouml;VE and merge the module ([[diff|https://github.com/brigid-jp/love/compare/11.3...11.3-develop]]).
+I have forked L&ouml;VE and merged the module ([[diff|https://github.com/brigid-jp/love/compare/11.3...11.3-develop]]).
 
 Checkout the forked repository:
 
