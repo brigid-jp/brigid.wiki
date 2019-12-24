@@ -18,7 +18,11 @@ This module has features:
 * [[Windows|build.windows]]
 * [[iOS|build.iOS]]
 * [[Android|build.android]]
-* Otherwise, `luarocks install brigid`
+* Otherwise, simply:
+
+```Shell
+luarocks install brigid
+```
 
 ## Backends
 
