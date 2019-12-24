@@ -27,7 +27,7 @@ luarocks install brigid
 
 Platform | Crypto | HTTP(S)
 ----|----|----
-UNIX or UNIX like systems | OpenSSL EVP | libcurl easy
+UNIX or UNIX like systems | OpenSSL | libcurl easy
 macOS and iOS | CommonCrypto | NSURLSession
 Windows | bcrypt | WinHTTP
 Android | javax.crypto | java.net.HttpURLConnection
