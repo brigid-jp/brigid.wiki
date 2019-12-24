@@ -7,8 +7,12 @@ Therefore I prepare the compatible development environments.
 * [[luarocks-3.2.1-windows-32.zip|https://luarocks.github.io/luarocks/releases/luarocks-3.2.1-windows-32.zip]]
 
 There are library dependencies:
-* LuaBinaries: lua5.1.dll is required for lua5.1.exe, lua5.1.lib and lua51.dll. lua51.dll is required for lua51.lib.
-* L&ouml;VE: lua51.dll is required for love.exe
+
+Name | Dependencies
+----|----
+LuaBinaries | lua5.1.dll is required for lua5.1.exe, lua5.1.lib and lua51.dll
+LuaBinaries | lua51.dll is required for lua51.lib
+L&ouml;VE | lua51.dll is required for love.exe
 
 I want to build the module link with lua51.dll to use with L&ouml;VE.
 My file layouts are:
