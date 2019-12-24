@@ -23,14 +23,17 @@ message | string | "cancel" when the callback explicitly cancel the task, or the
 
 ## Callbacks
 
-The callbacks explicitly cancel the task by returning false.
-
 ### Parameters
 
 Callback | Name | Type | Summary
 ----|----|----|----
-progress | now | integer |
-progress | total | integer |
-header | code | header |
-header | header | table |
-write | body | [[view]] |
+progress | now | integer | The number of bytes uploaded
+progress | total | integer | The total number of bytes expects to upload
+header | code | header | The response status code
+header | header | table | The response header fields
+write | body | [[view]] | The response body data
+
+### Returns
+
+The callbacks can explicitly cancel the task by returning false.
+Otherwise, the result is ignored.
