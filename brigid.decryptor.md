@@ -26,4 +26,4 @@ message | string | The error message
 
 Callback | Name | Type | Summary
 ----|----|----|----
-write | out | [[view]] | The plaintext
+write | out | [[view]] | The plaintext data
