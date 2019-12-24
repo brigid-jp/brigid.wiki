@@ -36,8 +36,8 @@ c:/opt/lua-x64/lib/lua5.1.lib
 
 (You can download [[them|https://brigid.jp/pub/lua-x64.zip]], if you want)
 
-Now, I can use LuaRocks to build the module.
 First, start the developer command prompt for Visual Studio by administrator user.
+Then, build and install the module.
 
 ```
 chcp 65001
