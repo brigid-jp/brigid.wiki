@@ -8,7 +8,7 @@ Therefore I prepare the compatible development environments.
 
 There are library dependencies:
 
-Name | Dependencies
+Distribution | Dependencies
 ----|----
 LuaBinaries | lua5.1.dll is required for lua5.1.exe, lua5.1.lib and lua51.dll
 LuaBinaries | lua51.dll is required for lua51.lib
