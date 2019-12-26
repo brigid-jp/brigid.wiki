@@ -8,5 +8,5 @@ result, message = hasher:finalize()
 
 Name | Type | Summary
 ----|----|----
-result | string or [[fail]] | The digest
+result | string or [[fail]] | The digest on success
 message | string | The error message
