@@ -11,8 +11,8 @@ Name | Summary
 
 Name | Summary
 ----|----
-[[cryptor:update]] | Update the cryptor state.
-[[cryptor:close]] | Close the cryptor.
+[[cryptor:update]] | Update the cryptor state
+[[cryptor:close]] | Close the cryptor
 
 ## Examples
 
