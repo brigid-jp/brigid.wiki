@@ -16,5 +16,5 @@ padding | boolean | Finalize or not (default: false)
 
 Name | Type | Summary
 ----|----|----
-result | [[Cryptor]] or [[fail]] | The cryptor on success
+result | [[cryptor]] or [[fail]] | The cryptor on success
 message | string | The error message
