@@ -44,6 +44,7 @@ Android | java.security/javax.crypto | java.net.HttpURLConnection
 Name | Summary
 ----|----
 [[cryptor]] | Encrypt or decrypt a data, then invoke the callback
+[[hasher]] | Digest a message
 [[http_session]] | Send a HTTP(S) request, then invoke the callbacks
 [[view]] | Temporal reference of the memory block
 [[data_writer]] | Data writer
