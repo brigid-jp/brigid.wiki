@@ -15,7 +15,7 @@ This module has features:
 
 ## How to build
 
-* [[Windows|build.windows]]
+* [[Windows (64bit)|build.windows.x64]]
 * [[iOS|build.iOS]]
 * [[Android|build.android]]
 
