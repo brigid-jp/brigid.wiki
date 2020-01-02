@@ -46,7 +46,7 @@ c:/opt/lua-{arch}/include/lualib.h
 c:/opt/lua-{arch}/lib/lua5.1.lib
 ```
 
-(You can download [[the 64bit binaries|https://brigid.jp/pub/lua-x64.zip]] and [[the 32bit binaries|https://brigid.jp/pub/lua-x86.zip]], if you want)
+(You can download [[64bit binaries|https://brigid.jp/pub/lua-x64.zip]] and [[32bit binaries|https://brigid.jp/pub/lua-x86.zip]], if you want)
 
 First, start the developer command prompt for Visual Studio by administrator user.
 Then, build and install the module.
