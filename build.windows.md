@@ -7,6 +7,7 @@ Therefore I prepare the compatible development environments.
 * [[lua-5.1.5_Win64_bin.zip|https://sourceforge.net/projects/luabinaries/files/5.1.5/Tools%20Executables/lua-5.1.5_Win64_bin.zip/download]]
 * [[lua-5.1.5_Win64_dll12_lib.zip|https://sourceforge.net/projects/luabinaries/files/5.1.5/Windows%20Libraries/Dynamic/lua-5.1.5_Win64_dll12_lib.zip/download]]
 * [[luarocks-3.2.1-windows-32.zip|https://luarocks.github.io/luarocks/releases/luarocks-3.2.1-windows-32.zip]]
+* [[love-11.3-win64.zip|https://bitbucket.org/rude/love/downloads/love-11.3-win64.zip]]
 
 ## 32bit
 
@@ -14,6 +15,7 @@ Therefore I prepare the compatible development environments.
 * [[lua-5.1.5_Win32_bin.zip|https://sourceforge.net/projects/luabinaries/files/5.1.5/Tools%20Executables/lua-5.1.5_Win32_bin.zip/download]]
 * [[lua-5.1.5_Win32_dll12_lib.zip|https://sourceforge.net/projects/luabinaries/files/5.1.5/Windows%20Libraries/Dynamic/lua-5.1.5_Win32_dll12_lib.zip/download]]
 * [[luarocks-3.2.1-windows-32.zip|https://luarocks.github.io/luarocks/releases/luarocks-3.2.1-windows-32.zip]]
+* [[love-11.3-win32.zip|https://bitbucket.org/rude/love/downloads/love-11.3-win32.zip]]
 
 There are library dependencies:
 
