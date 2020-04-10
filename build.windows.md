@@ -53,7 +53,7 @@ c:/opt/lua-{arch}/lib/lua5.1.lib
 First, start the developer command prompt for Visual Studio by administrator user.
 Then, build and install the module.
 
-```
+```Batchfile
 chcp 65001
 rem {arch} is x64
 set PATH=c:\opt\lua-x64\bin;%PATH%
