@@ -39,7 +39,7 @@ Android | java.security/javax.crypto | java.net.HttpURLConnection
 * [[data]]
 * [[fail]]
 * [[ffi]]
-* [[toclose]]
+* [[to-be-closed]]
 
 ## Types
 
