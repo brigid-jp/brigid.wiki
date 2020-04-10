@@ -1,5 +1,5 @@
 L&ouml;VE is built by Visual Studio 2013.
-Therefore I prepare the compatible development environments.
+Therefore, I prepare the compatible development environments.
 
 ## 64bit
 
