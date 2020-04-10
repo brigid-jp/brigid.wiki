@@ -55,6 +55,9 @@ Then, build and install the module.
 
 ```
 chcp 65001
-set PATH=c:\opt\lua-{arch}\bin;%PATH%
+rem {arch} is x64
+set PATH=c:\opt\lua-x64\bin;%PATH%
+rem {arch} is x86
+set PATH=c:\opt\lua-x86\bin;%PATH%
 luarocks --lua-version 5.1 install brigid
 ```
