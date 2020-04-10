@@ -1,8 +1,8 @@
-## Examples
+## Lua 5.4 Examples
 
 ```Lua
 do
-  local <toclose> writer = brigid.data_writer()
+  local <close> writer = brigid.data_writer()
   writer:write "foo\n"
   writer:write "bar\n"
   writer:write "baz\n"
