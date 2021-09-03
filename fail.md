@@ -11,8 +11,8 @@ Otherwise, the function returns fail and the error message.
 ### error
 
 ```Lua
-local result, message = pcall(brigid.file_writer, {})
-assert(not result)
+local status, message = pcall(brigid.file_writer, {})
+assert(not status)
 print(message)
 ```
 
@@ -23,8 +23,8 @@ bad argument #2 to '?' (string expected, got table)
 ### fail
 
 ```Lua
-local result, message = brigid.file_writer "/no-such-folder/no-such-file.txt"
-assert(not result)
+local status, message = brigid.file_writer "/no-such-folder/no-such-file.txt"
+assert(not status)
 print(message)
 ```
 
