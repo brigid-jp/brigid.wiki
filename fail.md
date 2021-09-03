@@ -3,8 +3,8 @@ Otherwise, the function returns fail and the error message.
 
 ## The notation fail
 
-[[https://www.lua.org/work/doc/manual.html#6]]
-> The notation fail means a return value representing some kind of failure or the absence of a better value to return. Currently, fail is equal to nil, but that may change in future versions. The recommendation is to always test the success of these functions with (not status), instead of (status == nil).
+[[https://www.lua.org/manual/5.4/manual.html#6]]
+> The notation fail means a false value representing some kind of failure. (Currently, fail is equal to nil, but that may change in future versions. The recommendation is to always test the success of these functions with (not status), instead of (status == nil).)
 
 ## Examples
 
