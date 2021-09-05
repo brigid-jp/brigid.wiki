@@ -1,7 +1,9 @@
 L&ouml;VE is built by Visual Studio 2013.
 Therefore, I prepare the compatible development environments.
 
-## 64bit
+## Environments
+
+### 64bit
 
 * Microsoft Visual Studio Community 2013 with Update 5
 * [[LuaBinaries|http://luabinaries.sourceforge.net/]]
@@ -12,7 +14,7 @@ Therefore, I prepare the compatible development environments.
 * [[L&ouml;VE|https://love2d.org]]
   * [[love-11.3-win64.zip|https://bitbucket.org/rude/love/downloads/love-11.3-win64.zip]]
 
-## 32bit
+### 32bit
 
 * Microsoft Visual Studio Community 2013 with Update 5
 * [[LuaBinaries|http://luabinaries.sourceforge.net/]]
@@ -23,6 +25,8 @@ Therefore, I prepare the compatible development environments.
 * [[L&ouml;VE|https://love2d.org]]
   * [[love-11.3-win32.zip|https://bitbucket.org/rude/love/downloads/love-11.3-win32.zip]]
 
+## Dependencies
+
 There are library dependencies:
 
 Distribution | Dependencies
@@ -32,6 +36,8 @@ LuaBinaries | lua51.dll is required for lua51.lib
 L&ouml;VE | lua51.dll is required for love.exe
 
 I want to build the module link with lua51.dll to use with L&ouml;VE.
+
+## Layouts
 
 My file layout is:
 
