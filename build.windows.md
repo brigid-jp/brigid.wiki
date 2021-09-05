@@ -35,7 +35,7 @@ LuaBinaries | lua5.1.dll is required for lua5.1.exe, lua5.1.lib and lua51.dll
 LuaBinaries | lua51.dll is required for lua51.lib
 L&ouml;VE | lua51.dll is required for love.exe
 
-I want to build the module link with lua51.dll to use with L&ouml;VE.
+I want to build this module link with lua51.dll to use with L&ouml;VE.
 
 ## Layouts
 
