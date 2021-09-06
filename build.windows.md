@@ -96,6 +96,7 @@ Then, build and install the module.
 ### 64bit
 
 ```Batchfile
+%comspec% /k "C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\vcvarsall.bat" amd64
 chcp 65001
 set PATH=c:\opt\lua-x64\bin;%PATH%
 luarocks --lua-version 5.1 install brigid
@@ -104,6 +105,7 @@ luarocks --lua-version 5.1 install brigid
 ### 32bit
 
 ```Batchfile
+%comspec% /k "C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\vcvarsall.bat" x86
 chcp 65001
 set PATH=c:\opt\lua-x86\bin;%PATH%
 luarocks --lua-version 5.1 install brigid
