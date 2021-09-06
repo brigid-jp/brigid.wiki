@@ -41,6 +41,31 @@ I want to build this module link with lua51.dll to use with L&ouml;VE.
 
 My file layout is:
 
+### 64bit
+
+```
+c:/opt/lua-x64
+c:/opt/lua-x64/bin
+c:/opt/lua-x64/bin/lua5.1.dll
+c:/opt/lua-x64/bin/lua5.1.exe
+c:/opt/lua-x64/bin/lua51.dll
+c:/opt/lua-x64/bin/luarocks-admin.exe
+c:/opt/lua-x64/bin/luarocks.exe
+c:/opt/lua-x64/include
+c:/opt/lua-x64/include/lauxlib.h
+c:/opt/lua-x64/include/lua.h
+c:/opt/lua-x64/include/lua.hpp
+c:/opt/lua-x64/include/luaconf.h
+c:/opt/lua-x64/include/lualib.h
+c:/opt/lua-x64/lib
+c:/opt/lua-x64/lib/lua5.1.lib
+```
+
+(You can download [[64bit binaries|https://brigid.jp/pub/lua-x64.zip]], if you want)
+
+
+### 32bit
+
 ```
 -- {arch} is x64 or x86
 
