@@ -35,7 +35,8 @@ LuaBinaries | lua5.1.dll is required for lua5.1.exe, lua5.1.lib and lua51.dll
 LuaBinaries | lua51.dll is required for lua51.lib
 L&ouml;VE | lua51.dll is required for love.exe
 
-I want to build this module link with lua51.dll to use with L&ouml;VE. Therefore, I rename lua51.lib of LuaBinaries to lua5.1.lib.
+I want to build this module link with lua51.dll to use with L&ouml;VE.
+Therefore, I rename lua51.lib of LuaBinaries to lua5.1.lib.
 
 ## Layouts
 
@@ -87,16 +88,23 @@ c:/opt/lua-x86/lib/lua5.1.lib
 
 You can download [[32bit binaries|https://brigid.jp/pub/lua-x86.zip]], if you want.
 
-## Builds
+## Build
 
 First, start the developer command prompt for Visual Studio by administrator user.
 Then, build and install the module.
 
+### 64bit
+
 ```Batchfile
 chcp 65001
-rem {arch} is x64
 set PATH=c:\opt\lua-x64\bin;%PATH%
-rem {arch} is x86
+luarocks --lua-version 5.1 install brigid
+```
+
+### 32bit
+
+```Batchfile
+chcp 65001
 set PATH=c:\opt\lua-x86\bin;%PATH%
 luarocks --lua-version 5.1 install brigid
 ```
