@@ -88,7 +88,7 @@ c:/opt/lua-x86/lib/lua5.1.lib
 
 You can download [[32bit binaries|https://brigid.jp/pub/lua-x86.zip]], if you want.
 
-## Build
+## How to build
 
 First, start the developer command prompt for Visual Studio by administrator user.
 Then, build and install the module.
