@@ -35,7 +35,7 @@ LuaBinaries | lua5.1.dll is required for lua5.1.exe, lua5.1.lib and lua51.dll
 LuaBinaries | lua51.dll is required for lua51.lib
 L&ouml;VE | lua51.dll is required for love.exe
 
-I want to build this module link with lua51.dll to use with L&ouml;VE.
+I want to build this module link with lua51.dll to use with L&ouml;VE. Therefore, I rename lua51.lib of LuaBinaries to lua5.1.lib.
 
 ## Layouts
 
@@ -58,11 +58,10 @@ c:/opt/lua-x64/include/lua.hpp
 c:/opt/lua-x64/include/luaconf.h
 c:/opt/lua-x64/include/lualib.h
 c:/opt/lua-x64/lib
-c:/opt/lua-x64/lib/lua5.1.lib -- rename lua51.lib of LuaBinaries to lua5.1.lib
+c:/opt/lua-x64/lib/lua5.1.lib
 ```
 
-(You can download [[64bit binaries|https://brigid.jp/pub/lua-x64.zip]], if you want)
-
+You can download [[64bit binaries|https://brigid.jp/pub/lua-x64.zip]], if you want.
 
 ### 32bit
 
@@ -81,10 +80,10 @@ c:/opt/lua-x86/include/lua.hpp
 c:/opt/lua-x86/include/luaconf.h
 c:/opt/lua-x86/include/lualib.h
 c:/opt/lua-x86/lib
-c:/opt/lua-x86/lib/lua5.1.lib -- rename lua51.lib of LuaBinaries to lua5.1.lib
+c:/opt/lua-x86/lib/lua5.1.lib
 ```
 
-(You can download [[32bit binaries|https://brigid.jp/pub/lua-x86.zip]], if you want)
+You can download [[32bit binaries|https://brigid.jp/pub/lua-x86.zip]], if you want.
 
 ## Builds
 
