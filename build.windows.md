@@ -58,7 +58,7 @@ c:/opt/lua-x64/include/lua.hpp
 c:/opt/lua-x64/include/luaconf.h
 c:/opt/lua-x64/include/lualib.h
 c:/opt/lua-x64/lib
-c:/opt/lua-x64/lib/lua5.1.lib
+c:/opt/lua-x64/lib/lua5.1.lib -- rename lua51.lib of LuaBinaries to lua5.1.lib
 ```
 
 (You can download [[64bit binaries|https://brigid.jp/pub/lua-x64.zip]], if you want)
@@ -67,25 +67,26 @@ c:/opt/lua-x64/lib/lua5.1.lib
 ### 32bit
 
 ```
--- {arch} is x64 or x86
-
-c:/opt/lua-{arch}/bin/lua5.1.dll
-c:/opt/lua-{arch}/bin/lua5.1.exe
-c:/opt/lua-{arch}/bin/lua51.dll
-c:/opt/lua-{arch}/bin/luarocks-admin.exe
-c:/opt/lua-{arch}/bin/luarocks.exe
-
-c:/opt/lua-{arch}/include/lauxlib.h
-c:/opt/lua-{arch}/include/lua.h
-c:/opt/lua-{arch}/include/lua.hpp
-c:/opt/lua-{arch}/include/luaconf.h
-c:/opt/lua-{arch}/include/lualib.h
-
--- rename lua51.lib of LuaBinaries to lua5.1.lib
-c:/opt/lua-{arch}/lib/lua5.1.lib
+c:/opt/lua-x86
+c:/opt/lua-x86/bin
+c:/opt/lua-x86/bin/lua5.1.dll
+c:/opt/lua-x86/bin/lua5.1.exe
+c:/opt/lua-x86/bin/lua51.dll
+c:/opt/lua-x86/bin/luarocks-admin.exe
+c:/opt/lua-x86/bin/luarocks.exe
+c:/opt/lua-x86/include
+c:/opt/lua-x86/include/lauxlib.h
+c:/opt/lua-x86/include/lua.h
+c:/opt/lua-x86/include/lua.hpp
+c:/opt/lua-x86/include/luaconf.h
+c:/opt/lua-x86/include/lualib.h
+c:/opt/lua-x86/lib
+c:/opt/lua-x86/lib/lua5.1.lib -- rename lua51.lib of LuaBinaries to lua5.1.lib
 ```
 
-(You can download [[64bit binaries|https://brigid.jp/pub/lua-x64.zip]] and [[32bit binaries|https://brigid.jp/pub/lua-x86.zip]], if you want)
+(You can download [[32bit binaries|https://brigid.jp/pub/lua-x86.zip]], if you want)
+
+## Builds
 
 First, start the developer command prompt for Visual Studio by administrator user.
 Then, build and install the module.
