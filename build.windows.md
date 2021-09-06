@@ -39,9 +39,9 @@ I want to build this module link with lua51.dll to use with L&ouml;VE. Therefore
 
 ## Layouts
 
-My file layout is:
-
 ### 64bit
+
+My file layout is:
 
 ```
 c:/opt/lua-x64
@@ -64,6 +64,8 @@ c:/opt/lua-x64/lib/lua5.1.lib
 You can download [[64bit binaries|https://brigid.jp/pub/lua-x64.zip]], if you want.
 
 ### 32bit
+
+My file layout is:
 
 ```
 c:/opt/lua-x86
