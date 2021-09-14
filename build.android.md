@@ -13,7 +13,7 @@ git submodule update --init --recursive
 
 ## Environments
 
-* Android Studio
+* [[Android Studio|https://developer.android.com/studio/]]
 * [[Android NDK|https://developer.android.com/ndk/]]
 
 ## How to build
