@@ -1,5 +1,13 @@
 I have forked L&ouml;VE Android and merged the module ([[diff|https://github.com/brigid-jp/love-android/compare/11.3...11.3-develop]]).
 
+## Environments
+
+* [[Android Studio|https://developer.android.com/studio/]]
+* [[Android NDK|https://developer.android.com/ndk/]]
+
+[[https://developer.android.com/ndk/downloads/]]
+> In most cases it will be easier to use the Android SDK manager to install the NDK.
+
 ## How to checkout
 
 Checkout the forked repository:
@@ -10,14 +18,6 @@ cd love-android
 git checkout 11.3-develop
 git submodule update --init --recursive
 ```
-
-## Environments
-
-* [[Android Studio|https://developer.android.com/studio/]]
-* [[Android NDK|https://developer.android.com/ndk/]]
-
-[[https://developer.android.com/ndk/downloads/]]
-> In most cases it will be easier to use the Android SDK manager to install the NDK.
 
 ## How to build
 
