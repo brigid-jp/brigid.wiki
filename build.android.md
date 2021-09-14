@@ -16,9 +16,12 @@ git submodule update --init --recursive
 * [[Android Studio|https://developer.android.com/studio/]]
 * [[Android NDK|https://developer.android.com/ndk/]]
 
+https://developer.android.com/ndk/downloads/
+> In most cases it will be easier to use the Android SDK manager to install the NDK.
+
 ## How to build
 
 ```
 export ANDROID_HOME=$HOME/Library/Android/sdk
-export ANDROID_NDK_HOME=$HOME/Library/Android/sdk/ndk/...
+export ANDROID_NDK_HOME=$HOME/Library/Android/sdk/ndk/23.0.7599858
 ```
