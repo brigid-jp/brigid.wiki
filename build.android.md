@@ -28,7 +28,7 @@ export "ANDROID_NDK_HOME=$HOME/Library/Android/sdk/ndk/23.0.7599858"
 ./gradlew assemble
 ```
 
-## APKs
+## Packages
 
 * app/build/outputs/apk/debug/app-debug.apk
 * app/build/outputs/apk/release/app-release-unsigned.apk
