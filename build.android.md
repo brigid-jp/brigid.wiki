@@ -25,4 +25,10 @@ git submodule update --init --recursive
 export "JAVA_HOME=/Applications/Android Studio.app/Contents/jre/Contents/Home"
 export "ANDROID_HOME=$HOME/Library/Android/sdk"
 export "ANDROID_NDK_HOME=$HOME/Library/Android/sdk/ndk/23.0.7599858"
+./gradlew assemble
 ```
+
+## APKs
+
+* app/build/outputs/apk/debug/app-debug.apk
+* app/build/outputs/apk/release/app-release-unsigned.apk
