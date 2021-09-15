@@ -24,7 +24,7 @@ git submodule update --init --recursive
 ```Shell
 export "JAVA_HOME=/Applications/Android Studio.app/Contents/jre/Contents/Home"
 export "ANDROID_HOME=$HOME/Library/Android/sdk"
-export "ANDROID_NDK_HOME=$HOME/Library/Android/sdk/ndk/23.0.7599858"
+export "ANDROID_NDK_HOME=$HOME/Library/Android/sdk/ndk/21.3.6528147"
 ./gradlew assemble
 ```
 
