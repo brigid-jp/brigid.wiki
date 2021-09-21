@@ -31,5 +31,5 @@ env \
 
 ## Packages
 
-* app/build/outputs/apk/debug/app-debug.apk
+* [[app/build/outputs/apk/debug/app-debug.apk|https://brigid.jp/pub/app-debug.apk]]
 * app/build/outputs/apk/release/app-release-unsigned.apk
