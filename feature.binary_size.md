@@ -1,0 +1,6 @@
+Platform | Arch | Size
+----|----|----
+Linux | x64 | 142232
+macOS | x64 | 187552
+Windows | x64 | 104960
+Windows | x86 | 83968
