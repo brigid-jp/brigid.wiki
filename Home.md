@@ -8,7 +8,7 @@ My motivations are:
 * I want to use the native platform backends.
 
 This module has features:
-* [[Small binary size|feature.binary_size]] by using native platform backends.
+* [[Small binary size|feature.binary_size]] by using [[native platform backends|feature.backends]].
 * L&ouml;VE friendly. Most functions accept [[love.data|https://love2d.org/wiki/love.data]] as arguments.
 * [[LuaJIT|https://luajit.org/]] friendly. You can use [[ffi.copy|https://luajit.org/ext_ffi_api.html#ffi_copy]] to improve performance.
 * Lua 5.4 ready. Most types have __close metamethod.
@@ -24,15 +24,6 @@ Otherwise,
 ```Shell
 luarocks install brigid
 ```
-
-## Backends
-
-Platform | Crypto | HTTP(S)
-----|----|----
-UNIX or UNIX like systems | OpenSSL | libcurl easy
-macOS and iOS | CommonCrypto | NSURLSession
-Windows | bcrypt | WinHTTP
-Android | java.security/javax.crypto | java.net.HttpURLConnection
 
 ## Concepts
 
