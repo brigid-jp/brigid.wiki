@@ -28,7 +28,7 @@ luarocks install brigid
 ## How to use
 
 * On L&ouml;VE/Android, `require "brigid"` from the main thread, because the other threads created by [[love.thread.newThread|https://love2d.org/wiki/love.thread.newThread]] do not know proper CLASSPATH.
-* On L&ouml;VE/macOS and L&ouml;VE/Windows, you can side-by-side download this module.
+* On L&ouml;VE/macOS and L&ouml;VE/Windows, you can side-by-side download this module. See an example of download the binary by using [[luasocket|https://w3.impa.br/~diego/software/luasocket/]].
 
 ## Concepts
 
