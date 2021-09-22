@@ -27,7 +27,7 @@ luarocks install brigid
 
 ## How to use
 
-* On L&ouml;VE/Android, `require "brigid"` from the main thread. Because, the other threads created by [[love.thread.newThread|https://love2d.org/wiki/love.thread.newThread]] do not know proper CLASSPATHs. (brigid 1.6 or later caches Java class when `require`d)
+* On L&ouml;VE/Android, `require "brigid"` from the main thread, because the other threads created by [[love.thread.newThread|https://love2d.org/wiki/love.thread.newThread]] do not know proper CLASSPATH.
 
 ## Concepts
 
