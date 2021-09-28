@@ -5,7 +5,7 @@ A small but useful module.
 My motivations are:
 * I want to use the symmetric key encryption algorithms in [[L&ouml;VE|https://love2d.org/]], because some assets should be encrypted to publish.
 * I want to use HTTPS in L&ouml;VE. [[LuaSocket|http://w3.impa.br/~diego/software/luasocket/]] does not support HTTPS.
-* I want to use the native platform backends.
+* I want to use the [[native platform backends|feature.backends]].
 
 This module has features:
 * [[Small binary size|feature.binary_size]] by using [[native platform backends|feature.backends]].
