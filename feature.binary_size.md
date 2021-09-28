@@ -1,3 +1,5 @@
+## v1.6
+
 Platform | Arch | Size
 ----|----|---:
 Linux | x64 | 142232
