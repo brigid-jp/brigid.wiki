@@ -8,7 +8,7 @@ result, message = brigid.hasher(hash)
 
 Name | Type | Summary
 ----|----|----
-hash | [[data]] | "sha256" or "sha512"
+hash | [[data]] | "sha1", "sha256" or "sha512"
 
 ## Returns
 
