@@ -1,7 +1,7 @@
 Finalize the hasher state.
 
 ```Lua
-result, message = hasher:finalize()
+result, message = hasher:digest()
 ```
 
 ## Returns
