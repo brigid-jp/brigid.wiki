@@ -4,6 +4,6 @@ Temporal reference of the memory block. The module constructs a view of the inte
 
 Name | Summary
 ----|----
-[[view:get_string]] | Get the raw string as a string
+[[view:get_string]] | Get the raw data as a string
 [[view:get_pointer]] | Get the pointer of the view
 [[view:get_size]] | Get the size of the view in bytes
