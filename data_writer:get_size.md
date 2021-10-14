@@ -1,4 +1,4 @@
-Get the size of the data in bytes.
+Get the size of the raw data in bytes.
 
 ```Lua
 result = data_writer:get_size()
@@ -9,4 +9,4 @@ result = #data_writer
 
 Name | Type | Summary
 ----|----|----
-result | integer | The size of the data
+result | integer | The size of the raw data
