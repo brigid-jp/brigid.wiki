@@ -1,4 +1,4 @@
-Get the pointer of the data.
+Get the pointer of the raw data.
 
 ```Lua
 result = data_writer:get_pointer()
@@ -8,4 +8,4 @@ result = data_writer:get_pointer()
 
 Name | Type | Summary
 ----|----|----
-result | [[pointer]] | The pointer of the data
+result | [[pointer]] | The pointer of the raw data
