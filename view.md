@@ -12,4 +12,5 @@ Name | Summary
 
 Name | Summary
 ----|----
+__len | Alias to [[view:get_size]]
 __tostring | Alias to [[view:get_string]]
