@@ -10,8 +10,16 @@ Name | Summary
 
 Name | Summary
 ----|----
-[[data_writer:write]] | Write a data
-[[data_writer:get_string]] | Get the raw data as a string
 [[data_writer:get_pointer]] | Get the pointer of the data
 [[data_writer:get_size]] | Get the size of the data in bytes
+[[data_writer:get_string]] | Get the raw data as a string
 [[data_writer:close]] | Close the data writer
+[[data_writer:write]] | Write a data
+
+## Metafunctions
+
+Name | Summary
+----|----
+__close | Alias to [[data_writer:close]]
+__len | Alias to [[data_writer:get_size]]
+__tostring | Alias to [[data_writer:get_string]]
