@@ -12,7 +12,7 @@ Name | Summary
 ----|----
 [[file_writer:close]] | Close the file writer
 [[file_writer:write]] | Write a data
-[[file_writer:flush]] | Flush a data into the file
+[[file_writer:flush]] | Flush a data to the file
 
 ## Metafunctions
 
