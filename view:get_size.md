@@ -1,4 +1,4 @@
-Get the size of the view in bytes.
+Get the size of the raw data in bytes.
 
 ```Lua
 result = view:get_size()
@@ -9,4 +9,4 @@ result = #view
 
 Name | Type | Summary
 ----|----|----
-result | integer | the size of the view
+result | integer | the size of the raw data
