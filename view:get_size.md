@@ -2,6 +2,7 @@ Get the size of the view in bytes.
 
 ```Lua
 result = view:get_size()
+result = #view
 ```
 
 ## Returns
