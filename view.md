@@ -12,4 +12,4 @@ Name | Summary
 
 Name | Summary
 ----|----
-__tostring | [[view:get_string]]
+__tostring | Alias to [[view:get_string]]
