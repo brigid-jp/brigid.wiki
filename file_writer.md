@@ -10,5 +10,11 @@ Name | Summary
 
 Name | Summary
 ----|----
-[[file_writer:write]] | Write a data
 [[file_writer:close]] | Close the file writer
+[[file_writer:write]] | Write a data
+
+## Metafunctions
+
+Name | Summary
+----|----
+__close | Alias to [[file_writer:close]]
