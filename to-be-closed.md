@@ -6,9 +6,9 @@
 
 ```Lua
 do
-  local writer <close> = brigid.data_writer()
-  writer:write "foo\n"
-  writer:write "bar\n"
-  writer:write "baz\n"
+  local data_writer <close> = brigid.data_writer()
+  data_writer:write "foo\n"
+  data_writer:write "bar\n"
+  data_writer:write "baz\n"
 end -- writer is closed
 ```
