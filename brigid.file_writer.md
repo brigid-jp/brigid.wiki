@@ -8,7 +8,7 @@ result, message = brigid.file_writer(path)
 
 Name | Type | Summary
 ----|----|----
-path | [[data]] | The path of the file
+path | string | The path of the file
 
 ## Returns
 
