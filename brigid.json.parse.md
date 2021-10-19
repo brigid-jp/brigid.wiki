@@ -9,7 +9,7 @@ result, message = brigid.json.parse(data, null)
 
 Name | Type | Summary
 ----|----|----
-data | [[data]] | The JSON text to be parsed
+data | [[data]] | The JSON text
 null | value | The null value (default: nil)
 
 ## Returns
