@@ -52,6 +52,7 @@ Name | Summary
 
 Name | Summary
 ----|----
+[[brigid.get_lightuserdata_bits]] | Get the range of light userdata
 [[brigid.get_version]] | Get the version of the module
 
 ## Values
