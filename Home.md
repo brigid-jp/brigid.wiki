@@ -59,4 +59,4 @@ Name | Summary
 
 Name | Summary
 ----|----
-brigid.null | Lightuserdata represents nullptr
+brigid.null | Lightuserdata represents a null pointer
