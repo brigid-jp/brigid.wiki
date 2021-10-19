@@ -52,11 +52,11 @@ Name | Summary
 
 Name | Summary
 ----|----
-[[brigid.get_lightuserdata_bits]] | Get the range of `lightuserdata`
+[[brigid.get_lightuserdata_bits]] | Get the range of lightuserdata
 [[brigid.get_version]] | Get the version of the module
 
 ## Values
 
 Name | Summary
 ----|----
-brigid.null | `Lightuserdata` represents nullptr
+brigid.null | Lightuserdata represents nullptr
