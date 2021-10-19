@@ -13,5 +13,5 @@ result | string | the version of the module
 ## Examples
 
 ```Lua
-print(brigid.get_version())
+io.write(brigid.get_version(), "\n")
 ```
