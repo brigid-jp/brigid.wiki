@@ -15,5 +15,5 @@ null | value | null value (default: nil)
 
 Name | Type | Summary
 ----|----|----
-result | value or fail | The value on success
+result | value or [[fail]] | The value on success
 message | string | The error message
