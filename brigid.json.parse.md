@@ -1,7 +1,8 @@
 Parse a JSON text.
 
 ```Lua
-result, message = brigid.json.parse(data [, null])
+result, message = brigid.json.parse(data)
+result, message = brigid.json.parse(data, null)
 ```
 
 ## Parameters
