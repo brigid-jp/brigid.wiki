@@ -53,3 +53,9 @@ Name | Summary
 Name | Summary
 ----|----
 [[brigid.get_version]] | Get the version of the module
+
+## Values
+
+Name | Summary
+----|----
+brigid.null | Light userdata represents nullptr
