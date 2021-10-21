@@ -4,4 +4,4 @@ A JSON array.
 
 Name | Summary
 ----|----
-brigid.json.array | Create a JSON array
+[[brigid.json.array]] | Create a JSON array
