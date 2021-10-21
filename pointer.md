@@ -1,6 +1,5 @@
 A raw pointer.
-
-The real type is `cdata<void*>` under LuaJIT, otherwise `lightuserdata`.
+The real type is `lightuserdata`, or may be `cdata<void*>` under LuaJIT.
 
 ## Examples
 
