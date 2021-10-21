@@ -35,7 +35,7 @@ luarocks install brigid
 
 * [[data]]
 * [[fail]]
-* [[ffi]]
+* [[ffi]] / [[pointer]]
 * [[to-be-closed]]
 
 ## Types
