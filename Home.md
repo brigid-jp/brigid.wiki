@@ -48,7 +48,6 @@ Name | Summary
 [[view]] | Temporal reference of the memory block
 [[data_writer]] | Data writer
 [[file_writer]] | File writer
-[[json.array]] | JSON array
 
 ## Functions
 
