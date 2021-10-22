@@ -1,3 +1,12 @@
+## v1.8
+
+Platform | Arch | Size
+----|----|---:
+Linux | x64 | 
+macOS | x64 | 224032
+Windows | x64 | 129536
+Windows | x86 | 105984
+
 ## v1.7
 
 Platform | Arch | Size
