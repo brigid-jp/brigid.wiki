@@ -2,6 +2,7 @@ Close the cryptor.
 
 ```Lua
 result = cryptor:close()
+local cryptor <close> = brigid.encryptor(...) or brigid.decryptor(...)
 ```
 
 ## Returns
