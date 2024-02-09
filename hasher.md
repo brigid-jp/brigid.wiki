@@ -12,7 +12,6 @@ Name | Summary
 ----|----
 [[hasher:update]] | Update the hasher state
 [[hasher:digest]] | Finalize the hasher state
-[[hasher:close]] | Close the hasher
 
 ## Examples
 
