@@ -2,7 +2,6 @@ Close the data writer.
 
 ```Lua
 result = data_writer:close()
-local data_writer <close>
 ```
 
 ## Returns
