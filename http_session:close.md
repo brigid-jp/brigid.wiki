@@ -3,6 +3,7 @@ In macOS, if the session remains alive when a program terminates, a fatal error 
 
 ```Lua
 result = http_session:close()
+local http_session <close> = brigid.http_session(...)
 ```
 
 ## Returns
