@@ -15,6 +15,7 @@ Name | Summary
 [[data_writer:get_string]] | Get the raw data as a string
 [[data_writer:close]] | Close the data writer
 [[data_writer:write]] | Write a data
+[[data_writer:reserve]] | Increase the capacity of the internal buffer
 
 ## Metafunctions
 
