@@ -1,4 +1,4 @@
-Create an JSON array.
+Create an empty JSON array.
 
 ```Lua
 result = brigid.json.array()
