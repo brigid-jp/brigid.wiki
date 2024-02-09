@@ -14,6 +14,13 @@ Name | Summary
 [[cryptor:update]] | Update the cryptor state
 [[cryptor:close]] | Close the cryptor
 
+
+## Metafunctions
+
+Name | Summary
+----|----
+__close | Alias to [[crytor:close]]
+
 ## Examples
 
 ```Lua
