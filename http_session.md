@@ -13,6 +13,12 @@ Name | Summary
 [[http_session:request]] | Send a HTTP(S) request
 [[http_session:close]] | Close the HTTP(S) session
 
+## Metafunctions
+
+Name | Summary
+----|----
+__close | Alias to [[http_session:close]]
+
 ## Examples
 
 ```Lua
