@@ -55,6 +55,7 @@ Name | Summary
 ----|----
 [[brigid.get_lightuserdata_bits]] | Get the range of lightuserdata
 [[brigid.get_version]] | Get the version of the module
+[[brigid.json.array]] | Create an empty JSON array
 [[brigid.json.parse]] | Parse a JSON text
 
 ## Values
