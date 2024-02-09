@@ -2,7 +2,6 @@ Close the file writer
 
 ```Lua
 result = file_writer:close()
-local file_writer <close>
 ```
 
 ## Returns
