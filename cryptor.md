@@ -19,7 +19,7 @@ Name | Summary
 
 Name | Summary
 ----|----
-__close | Alias to [[crytor:close]]
+__close | Alias to [[cryptor:close]]
 
 ## Examples
 
